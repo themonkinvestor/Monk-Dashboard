@@ -1,0 +1,6 @@
+date,description,amount,currency,category,source_tag
+2026-05-03,Stripe payout May sample,8120.00,USD,revenue,stripe
+2026-05-08,Patreon deposit sample,1425.00,USD,revenue,patreon
+2026-05-12,Substack deposit sample,950.00,USD,revenue,substack
+2026-05-14,Editing software sample,-79.00,USD,software,expense
+2026-05-18,Unknown deposit sample,650.00,USD,,unknown

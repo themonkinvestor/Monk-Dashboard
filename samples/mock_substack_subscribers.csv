@@ -1,0 +1,4 @@
+email_hash,status,type,monthly_amount,subscribed_at
+hash_mock_001,paid,monthly,12.00,2026-05-02T00:00:00Z
+hash_mock_002,paid,annual,8.00,2026-05-04T00:00:00Z
+hash_mock_003,free,free,0.00,2026-05-05T00:00:00Z

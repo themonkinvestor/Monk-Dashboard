@@ -1,0 +1,7 @@
+# Replace these placeholders with real GitHub users or teams before enforcing.
+# * @monk-owner
+# /docs/ @monk-owner @teacher-reviewer
+# /src/lib/metrics/ @monk-owner @teacher-reviewer
+# /src/lib/reconciliation/ @monk-owner @teacher-reviewer
+# /src/lib/connectors/ @monk-owner @teacher-reviewer
+# /supabase/ @monk-owner @teacher-reviewer

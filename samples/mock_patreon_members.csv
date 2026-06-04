@@ -1,0 +1,4 @@
+member_id,patron_status,tier_title,currently_entitled_amount_cents,pledge_relationship_start,last_charge_date
+patron_mock_001,active_patron,Founding Member,2500,2026-01-10T00:00:00Z,2026-05-08T00:00:00Z
+patron_mock_002,active_patron,Supporter,1000,2026-03-15T00:00:00Z,2026-05-08T00:00:00Z
+patron_mock_003,former_patron,Supporter,0,2025-12-01T00:00:00Z,2026-04-08T00:00:00Z

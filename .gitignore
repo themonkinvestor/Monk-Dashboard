@@ -1,0 +1,67 @@
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# builds and coverage
+coverage/
+dist/
+
+# local env and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p8
+*.p12
+*.crt
+secrets/
+
+# Supabase local state
+supabase/.branches/
+supabase/.temp/
+supabase/.env
+supabase/.env.*
+supabase/seed.local.sql
+supabase/dumps/
+*.dump
+*.sql.gz
+
+# live exports and financial data
+exports/
+imports/live/
+imports/raw/
+data/live/
+data/raw/
+bank-exports/
+stripe-exports/
+patreon-exports/
+substack-exports/
+meta-exports/
+audience-exports/
+financial-exports/
+customer-exports/
+*.live.csv
+*.bank.csv
+*.stripe.csv
+*.patreon.csv
+*.substack.csv
+*.meta.csv
+*.audience.csv
+*.financial.csv
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*

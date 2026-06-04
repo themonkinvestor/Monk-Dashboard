@@ -1,0 +1,5 @@
+id,type,created,amount,currency,customer,metadata_campaign
+ch_mock_001,charge,2026-05-01T10:00:00Z,5000,USD,cus_mock_001,launch_may
+in_mock_002,invoice,2026-05-02T10:00:00Z,3500,USD,cus_mock_002,launch_may
+re_mock_003,refund,2026-05-04T10:00:00Z,-2500,USD,cus_mock_001,launch_may
+po_mock_004,payout,2026-05-03T10:00:00Z,812000,USD,,reconciliation_only
