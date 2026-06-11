@@ -8,6 +8,7 @@ out/
 # builds and coverage
 coverage/
 dist/
+*.tsbuildinfo
 
 # local env and secrets
 .env

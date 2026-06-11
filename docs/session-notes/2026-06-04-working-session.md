@@ -25,11 +25,12 @@ security posture, data boundaries, and agent file ownership are reviewed.
 
 | Branch | PR link | Files created | Issues/errors | Review status | Ready for parallel agents |
 | --- | --- | --- | --- | --- | --- |
-| `agent/scaffold-foundation` | Pending | Foundation scaffold, docs, sample mock data, tests, Supabase migration, connector stubs, metrics/reconciliation rules | Files are present locally but not yet staged or committed; dependency checks were blocked because `npm` was unavailable in the runtime | Needs commit, local checks, and human review | Pending |
+| `main` | Not needed for initial foundation import | Foundation scaffold, docs, sample mock data, tests, Supabase migration, connector stubs, metrics/reconciliation rules | Foundation commit is pushed; `main` is default; npm is installed; local validation checks still need to run | Needs local checks and human review | Pending |
+| `agent/scaffold-foundation` | Not needed for initial foundation import | Same foundation commit as `main` | Historical foundation branch still exists on GitHub | Reference branch only | No |
 
 ## Local Setup Status
 
-- [ ] `npm install`
+- [x] `npm install`
 - [ ] `npm run dev`
 - [ ] `npm run lint`
 - [ ] `npm run typecheck`
@@ -37,26 +38,26 @@ security posture, data boundaries, and agent file ownership are reviewed.
 - [ ] Missing scripts reviewed
 - [ ] Errors/blockers documented
 
-Current known blocker: dependency-based checks have not been run yet because the
-available runtime did not expose `npm`, `npx`, `pnpm`, or `corepack`.
+Current status: Node.js and npm are installed. `npm install` generated
+`package-lock.json`. Local validation commands still need to run.
 
 ## Transition Gate
 
 ### Green
 
-- [ ] `README.md` exists.
-- [ ] `AGENTS.md` exists.
-- [ ] `.env.example` exists.
-- [ ] `.gitignore` protects secrets/live data.
-- [ ] `docs/project-plan.md` exists.
-- [ ] `docs/parallel-agents.md` exists.
-- [ ] `docs/security-and-live-data.md` exists.
-- [ ] `docs/local-setup.md` exists.
-- [ ] Revenue rules are documented.
-- [ ] Bank reconciliation rules are documented.
-- [ ] Audience attribution rules are documented.
-- [ ] File boundaries are documented.
-- [ ] No live data or secrets are committed.
+- [x] `README.md` exists.
+- [x] `AGENTS.md` exists.
+- [x] `.env.example` exists.
+- [x] `.gitignore` protects secrets/live data.
+- [x] `docs/project-plan.md` exists.
+- [x] `docs/parallel-agents.md` exists.
+- [x] `docs/security-and-live-data.md` exists.
+- [x] `docs/local-setup.md` exists.
+- [x] Revenue rules are documented.
+- [x] Bank reconciliation rules are documented.
+- [x] Audience attribution rules are documented.
+- [x] File boundaries are documented.
+- [x] No live data or secrets are committed.
 
 ### Yellow
 
@@ -92,19 +93,26 @@ available runtime did not expose `npm`, `npx`, `pnpm`, or `corepack`.
 
 ## Decisions Made Today
 
-- 
+- Foundation scaffold was committed and pushed to GitHub.
+- Lowercase `main` was created and set as the default branch.
+- Initial foundation PR is no longer needed because `main` already contains the
+  foundation commit.
+- Future work should use one branch per agent and PRs into `main`.
+- Node.js and npm were installed locally.
 
 ## Blockers
 
-- 
+- Local validation checks have not run yet.
+- Confirm and delete the extra capitalized `Main` branch if it still appears on
+  GitHub.
 
 ## Next Actions
 
-- [ ] Stage and commit the existing foundation scaffold.
-- [ ] Run `npm install` in an environment with npm available.
+- [x] Stage and commit the existing foundation scaffold.
+- [x] Run `npm install` in an environment with npm available.
 - [ ] Run local checks: `npm run lint`, `npm run typecheck`, and `npm test`.
 - [ ] Review `.gitignore` protections before any live import work.
 - [ ] Confirm CODEOWNERS placeholders with real GitHub handles or teams.
-- [ ] Open a PR for `agent/scaffold-foundation`.
+- [ ] Delete extra `Main` branch if it still exists.
 - [ ] Review the transition gate with Monk and teacher.
-- [ ] Launch Wave 1 agents only after the foundation PR is stable.
+- [ ] Launch Wave 1 agents only after local checks pass.
