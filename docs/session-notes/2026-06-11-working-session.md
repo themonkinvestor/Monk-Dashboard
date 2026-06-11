@@ -66,17 +66,15 @@ the reviewed files.
 - No required foundation files are missing.
 - No required documentation topics are missing.
 - No transition-gate items are currently missing.
-- Local `main` has checkpoint commits ahead of `origin/main`; push after this
-  cleanup checkpoint is committed.
+- Local `main` is synced with `origin/main` as of the GREEN gate checkpoint.
 
 ## Recommended Next Codex Task
 
-Start Wave 1 agent planning/launch after this cleanup checkpoint is committed
-and pushed:
+Start Wave 1 agent planning/launch:
 
-1. Commit the ESLint cleanup and this GREEN session note.
-2. Push `main` to GitHub.
-3. Start Wave 1 agents on their own branches.
+1. Create one branch per Wave 1 agent.
+2. Keep each agent inside its documented file boundaries.
+3. Require PR review before merging back to `main`.
 
 ## Cleanup Checklist
 
@@ -87,11 +85,11 @@ and pushed:
 - [x] Run `npm test`.
 - [x] Confirm `.gitignore` still excludes local secrets, live data, and build
       info files.
-- [ ] Push the saved checkpoint and cleanup commit to `origin/main`.
+- [x] Push the saved checkpoint and cleanup commit to `origin/main`.
 
 ## Agents Safe To Launch Next
 
-Wave 1 can start after this checkpoint is committed and pushed:
+Wave 1 can start:
 
 - `agent/scaffold-foundation`
 - `agent/schema-metrics`
